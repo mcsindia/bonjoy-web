@@ -1,0 +1,1552 @@
+/* Main Wrapper */
+.web-content-wrapper {
+  margin: 0 auto;
+  /* Centers the content */
+  padding: 0 60px;
+  /* Adds equal padding on both sides */
+  max-width: 1200px;
+  /* Ensures the content does not stretch too wide */
+  width: 100%;
+  /* Takes full width of the screen */
+  box-sizing: border-box;
+  /* Includes padding in the total width */
+  text-align: left;
+  /* Ensures text is properly aligned */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1200px) {
+  .web-content-wrapper {
+    max-width: 95%;
+    /* Slightly smaller max-width for large screens */
+  }
+}
+
+@media (max-width: 992px) {
+
+  /* For tablets & small desktops */
+  .web-content-wrapper {
+    max-width: 90%;
+    /* Reduce max width */
+    padding: 0 15px;
+    /* Adjust padding */
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* For tablets & large phones */
+  .web-content-wrapper {
+    max-width: 95%;
+    /* Almost full width */
+    padding: 0 10px;
+    /* Reduce padding */
+  }
+}
+
+@media (max-width: 576px) {
+
+  /* For mobile devices */
+  .web-content-wrapper {
+    max-width: 100%;
+    /* Use full width */
+    padding: 0 8px;
+    /* Minimal padding */
+  }
+}
+
+@media (max-width: 400px) {
+
+  /* For very small phones */
+  .web-content-wrapper {
+    padding: 0 5px;
+    /* Minimal padding for compact screens */
+  }
+}
+
+/* Main Wrapper */
+
+/* Web Section Title and container */
+.web-section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.web-container {
+  padding: 2rem;
+}
+
+/* Web Section Title and container */
+
+/* Header Styles */
+.web-navbar {
+  background-color: #222;
+  /* dark gradient or solid */
+  padding: 0.8rem 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Navbar Brand */
+.web-navbar-brand {
+  font-size: 1.8rem !important;
+  font-weight: bold;
+  color: #fff !important;
+  transition: color 0.3s ease;
+  padding-left: 110px;
+}
+
+.logo-img {
+  height: 60px;
+  /* Increased height */
+  width: auto;
+  margin-right: 0px;
+  padding: 0 !important;
+}
+
+/* Navbar Links */
+.web-nav-link {
+  font-size: 1.2rem !important;
+  font-weight: 500;
+  color: #ddd !important;
+  transition: color 0.3s ease;
+  padding: 15px !important;
+  text-decoration: none;
+}
+
+.web-nav-link:hover {
+  color: #FCC737 !important;
+}
+
+.navbar-container {
+  padding-right: 110px;
+}
+
+/* Mobile View Adjustments */
+@media (max-width: 992px) {
+  .web-navbar-brand {
+    padding-left: 0;
+  }
+
+  .web-navbar {
+    padding: 8px 15px;
+  }
+
+  .web-nav-link {
+    padding: 12px;
+    text-align: center;
+  }
+
+  .web-navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+  }
+
+  .web-navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=UTF8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba%28255,255,255,1%29' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+  }
+}
+
+/* Tablet-Specific Adjustments */
+@media (max-width: 768px) {
+  .web-navbar-brand {
+    padding-left: 0;
+  }
+
+  .web-navbar {
+    padding: 8px 10px;
+  }
+
+  .web-nav-link {
+    display: block;
+    text-align: left;
+    padding: 10px 15px;
+  }
+}
+
+/* Small Mobile Screens */
+@media (max-width: 480px) {
+  .web-navbar-brand {
+    font-size: 1.5rem;
+    padding-left: 0;
+  }
+
+  .web-custom-toggler-icon {
+    font-size: 1.2rem;
+  }
+
+  .web-nav-link {
+    font-size: 0.9rem;
+  }
+}
+
+.web-nav-link.active-link {
+  color: #FCC737 !important;
+}
+/* Header */
+
+/* Footer */
+.web-footer {
+  background-color: #222;
+  /* Dark background color */
+  color: #f8f9fa;
+  /* Light text color */
+  padding-top: 20px;
+}
+
+.footer-logo-img {
+  height: 120px;
+  /* Adjust size */
+  width: auto;
+  margin-right: 0px;
+  padding: 0 !important;
+}
+
+.web-footer h3 {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.web-footer-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #f8f9fa;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.web-footer-link {
+  text-decoration: none;
+  color: gray;
+  transition: color 0.3s ease;
+}
+
+.web-footer-link:hover {
+  color: #ffffff;
+}
+
+/* Footer Social Media Icons */
+.web-footer-social-icon {
+  transition: color 0.3s ease;
+  color: gray;
+}
+
+.web-footer-social-icon:hover {
+  color: #fff;
+}
+
+/* Footer Line */
+.web-footer-line {
+  border: 1px solid #fff;
+  margin: 0;
+}
+
+/* Footer Copyright */
+.web-footer-copyright {
+  margin-bottom: 0;
+  color: gray;
+}
+
+/* Layout Adjustments */
+.web-footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.web-footer-right-cols {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* Responsive Footer Styling */
+@media (max-width: 992px) {
+
+  /* Tablets */
+  .web-footer-heading {
+    font-size: 1.15rem;
+  }
+
+  .web-footer-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .web-footer-left-col {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .web-footer-right-cols {
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .web-footer-col {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Smaller Tablets & Large Phones */
+  .web-footer {
+    padding: 30px 0;
+  }
+
+  .web-footer-heading {
+    font-size: 1.1rem;
+  }
+
+  .web-footer-social-icon {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 576px) {
+
+  /* Mobile Phones */
+  .web-footer h3 {
+    font-size: 1.5rem;
+  }
+
+  .web-footer-heading {
+    font-size: 1rem;
+  }
+
+  .web-footer-link {
+    font-size: 0.9rem;
+  }
+
+  .web-footer-social-icon {
+    font-size: 18px;
+  }
+
+  .web-footer-col.text-center .d-flex {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+/* Footer */
+
+/* Hero Section for Driver */
+.driver-hero-section {
+  background-image: url("../../assets/images/bike-taxi-app.jpg");
+  color: white;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  margin-top: 80px;
+}
+
+.signup-form-container {
+  padding-left: 15px;
+}
+
+.signup-form {
+  background-color: white;
+  padding: 40px;
+  border-radius: 12px;
+  width: 350px;
+}
+
+.signup-form h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: bold;
+}
+
+.signup-form-group {
+  margin-bottom: 16px;
+}
+
+.signup-form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #444;
+}
+
+.signup-form-group input,
+.signup-form-group select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.signup-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #45a049;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.signup-form button:hover {
+  background-color: #4CAF50;
+}
+
+/* Hero Section for Driver */
+
+/* Earning page and all card custom css */
+.web-earning-page-container {
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.web-card-custom {
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.web-card-custom:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.web-card-custom .card-body {
+  padding: 2rem;
+}
+
+.web-card-custom .card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 1rem;
+  color: #333;
+}
+
+.web-card-custom .card-text {
+  font-size: 1rem;
+  color: #777;
+}
+
+.web-card-custom .web-icon {
+  font-size: 3rem;
+  color: #FCC737;
+  margin-bottom: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .web-card-custom .card-body {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .web-card-custom .card-body {
+    padding: 1.2rem;
+  }
+
+  .web-card-custom .card-title {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .web-card-custom .card-body {
+    padding: 1rem;
+  }
+
+  .web-card-custom .card-title {
+    font-size: 1.2rem;
+  }
+
+  .web-card-custom .web-icon {
+    font-size: 2.5rem;
+  }
+}
+
+/* Earning page and all card custom css */
+
+/* Global Styles for Document Section */
+.web-document-section {
+  padding: 20px 0;
+}
+
+.web-document-section .web-icon {
+  color: #FCC737;
+  font-size: 5rem;
+}
+
+.web-document-section .card-title {
+  font-weight: 500;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.web-document-section ul {
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.web-document-section ul li {
+  margin-bottom: 8px;
+  text-align: left;
+  padding-left: 40px;
+}
+
+.web-list-icon {
+  color: #FCC737;
+}
+
+@media (max-width: 1024px) {
+  .web-document-section .web-icon {
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .web-document-section .card-title {
+    font-size: 1.5rem;
+  }
+
+  .web-document-section ul li {
+    text-align: left;
+    padding-left: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .web-document-section {
+    padding: 2rem 0;
+  }
+
+  .web-document-section .web-icon {
+    font-size: 3rem;
+  }
+
+  .web-document-section .card-title {
+    font-size: 1.2rem;
+  }
+
+  .web-document-section ul li {
+    padding-left: 30px;
+  }
+}
+/* Global Styles for Document Section */
+
+/* Driver app and ride share app download Section */
+.web-section-container {
+  min-height: 80vh;
+  padding: 50px 0;
+  background-color: #FCC737;
+}
+
+.download-web-section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.web-section-description {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.web-qr-container {
+  text-align: center;
+}
+
+.web-qr-image {
+  max-width: 200px;
+  margin: 20px auto;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .download-web-section-title {
+    font-size: 2rem;
+  }
+
+  .web-section-description {
+    font-size: 1rem;
+  }
+
+  .web-phone-image {
+    max-width: 90%;
+    margin: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .download-web-section-title {
+    font-size: 1.75rem;
+  }
+
+  .web-section-description {
+    font-size: 0.9rem;
+  }
+
+  .web-phone-image {
+    max-width: 100%;
+  }
+}
+
+/* Driver app and ride share app download Section */
+
+/* Css for images used in hero download app for both driver and website */
+.web-phone-image {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+.web-app-download-img {
+  padding-left: 2px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .web-phone-img {
+    width: 80%;
+    /* Adjust image size on smaller screens */
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .web-phone-img {
+    width: 90%;
+    /* Increase image size on very small screens */
+  }
+}
+/* Css for images used in hero download app for both driver and website */
+
+/* Hero Section */
+.hero-section {
+  background-image: url("../../assets/images/hero-img-bg.jpg");
+  padding: 80px 0;
+  display: flex;
+  align-items: center;
+  position: relative;
+  color: white;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  min-height: 500px;
+  clip-path: polygon(0 0, 100% 0, 100% 80%, 0% 100%);
+  margin-top: 40px;
+}
+
+/* Hero Heading */
+.hero-heading {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Hero Subtext */
+.hero-subtext {
+  font-size: 1.3rem;
+  color: #333;
+}
+
+/* Hero Image */
+.hero-img {
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: 0 auto;
+  padding-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+
+  /* Tablets */
+  .hero-heading {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtext {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* iPads & smaller tablets */
+  .hero-section {
+    padding: 60px 0;
+  }
+
+  .hero-heading {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+
+  .hero-subtext {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+
+  .hero-img {
+    max-width: 80%;
+  }
+}
+
+@media (max-width: 576px) {
+
+  /* Phones */
+  .hero-section {
+    padding: 40px 0;
+  }
+
+  .hero-heading {
+    font-size: 1.8rem;
+  }
+
+  .hero-subtext {
+    font-size: 1rem;
+  }
+
+  .hero-img {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 400px) {
+
+  /* Small phones */
+  .hero-heading {
+    font-size: 1.6rem;
+  }
+
+  .hero-subtext {
+    font-size: 0.9rem;
+  }
+
+  .hero-img {
+    max-width: 100%;
+  }
+}
+
+/* Hero Section */
+
+/* Over view Section */
+.overview-section {
+  background-color: #f8f9fa;
+  /* Light grey for a classy feel */
+  padding: 60px 0;
+}
+
+.image-column {
+  text-align: center;
+}
+
+.overview-image {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.text-column {
+  padding-left: 20px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.overview-description {
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .text-column {
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .overview-description {
+    font-size: 1rem;
+  }
+}
+
+/* Overview Section */
+
+/* Contact Us Hero and about us hero */
+.contact-us-hero,
+.about-us-hero {
+  position: relative;
+  color: white;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  padding: 80px 0;
+  width: 100%;
+  margin-top: 80px;
+}
+
+.about-us-hero {
+  background-image: url("../../assets/images/about-us-hero.avif");
+}
+
+.contact-us-hero {
+  background-image: url("../../assets/images/contact-us-hero.jpg");
+}
+
+.contact-us-hero h1,
+.about-us-hero h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.contact-us-hero p,
+.about-us-hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+/* Contact Us Hero */
+
+/* Contact us Form */
+.contact-us {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  width: 100%;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Left Section: Image */
+.contact-image-wrapper {
+  position: relative;
+  width: 50%;
+  min-height: 100%;
+}
+
+.contact-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact-info {
+  position: absolute;
+  bottom: 5%;
+  left: 3%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 60%;
+  text-align: left;
+}
+
+.info-box {
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.info-box h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: #00796b;
+}
+
+.info-box p {
+  margin: 5px 0 0;
+  color: #555;
+}
+
+/* Right Section: Contact Form */
+.contact-form {
+  width: 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.contact-form h2 {
+  font-size: 2.2rem;
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: #333;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.contact-form hr {
+  width: 50%;
+  border: 1px solid #1C325B;
+  margin: 10px auto;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-size: 1rem;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #FCC737;
+  box-shadow: 0 0 5px rgba(0, 121, 107, 0.3);
+}
+
+.btn-submit {
+  background-color: #FCC737 !important;
+  color: white;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.3s ease-in-out;
+}
+
+.btn-submit:hover {
+  background-color: #e6b633 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .contact-container {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .contact-image-wrapper {
+    width: 100%;
+    height: 800px;
+  }
+
+  .contact-info {
+    bottom: 3%;
+    left: 3%;
+    width: 70%;
+  }
+
+  .contact-form {
+    width: 100%;
+    padding: 30px;
+  }
+
+  .contact-form h2 {
+    font-size: 2rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 1rem;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    width: 95%;
+  }
+
+  .contact-image-wrapper {
+    width: 100%;
+    height: 500px;
+  }
+
+  .contact-info {
+    bottom: 5%;
+    left: 5%;
+    width: 80%;
+  }
+
+  .info-box {
+    width: 100%;
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+
+  .contact-form {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .contact-form h2 {
+    font-size: 1.8rem;
+  }
+
+  .contact-form hr {
+    width: 70%;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .btn-submit {
+    font-size: 1rem;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-info {
+    bottom: 10%;
+    left: 5%;
+    width: 90%;
+  }
+
+  .info-box {
+    font-size: 0.85rem;
+  }
+
+  .contact-form h2 {
+    font-size: 1.6rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+
+  .btn-submit {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+
+/* Contact us Form */
+
+/* Feedback and Emergency Section Css */
+.container-feedback-emergency {
+  background-color: #FCC737;
+  padding: 10px 0;
+  margin: 0 auto;
+}
+
+.contact-extras {
+  padding: 20px 12px;
+  margin-top: 20px;
+  border-radius: 10px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feedback-section,
+.emergency-contact-section {
+  background-color: #fff;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feedback-section h3,
+.emergency-contact-section h3 {
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.star-rating .star {
+  transition: color 0.3s ease;
+}
+
+.emergency-contact-section a {
+  color: #e6b633;
+  text-decoration: none;
+}
+
+.emergency-contact-section a:hover {
+  text-decoration: underline;
+}
+
+/* Feedback and Emergency Section Css */
+
+/* Office Location Section */
+.office-location {
+  padding: 20px 8px;
+  border-radius: 10px;
+  margin-top: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.address-section h3,
+.map-section h3 {
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.address-section p {
+  color: #555;
+}
+
+.address-section strong {
+  color: #222;
+}
+
+.address-section .social-icons {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.address-section .social-icon {
+  font-size: 20px;
+  color: #222;
+  transition: color 0.3s ease;
+}
+
+.address-section .social-icon:hover {
+  color: #fcc737;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .office-location {
+    padding: 15px;
+    max-width: 95%;
+  }
+
+  .contact-extras,
+  .feedback-section,
+  .emergency-contact-section {
+    max-width: 95%;
+  }
+
+  .address-section h3,
+  .map-section h3 {
+    font-size: 1.5rem;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .social-icon {
+    font-size: 1.5rem;
+  }
+
+  iframe {
+    width: 100%;
+    height: 250px;
+  }
+}
+
+@media (max-width: 576px) {
+  .address-section {
+    padding: 10px;
+    max-width: 100%;
+  }
+
+  .contact-extras,
+  .feedback-section,
+  .emergency-contact-section {
+    max-width: 100%;
+  }
+
+  iframe {
+    height: 200px;
+  }
+
+  .social-icons {
+    gap: 15px;
+  }
+
+  .social-icon {
+    font-size: 1.25rem;
+  }
+}
+
+/* Office Location Css */
+
+/* About Us Intro */
+.intro-page {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Content Styling */
+.intro-content {
+  flex: 1;
+  padding-right: 20px;
+  max-width: 50%;
+}
+
+.intro-description {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Image Styling */
+.intro-image {
+  flex: 1;
+  text-align: center;
+  max-width: 50%;
+}
+
+.intro-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* RESPONSIVE DESIGN */
+/* For tablets & smaller screens */
+@media (max-width: 992px) {
+  .intro-page {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro-content,
+  .intro-image {
+    max-width: 100%;
+    padding-right: 0;
+  }
+
+  .intro-description {
+    font-size: 1rem;
+  }
+}
+
+/* For mobile screens */
+@media (max-width: 576px) {
+  .web-section-title h2 {
+    font-size: 1.6rem;
+  }
+
+  .intro-description {
+    font-size: 0.95rem;
+  }
+
+  .intro-image img {
+    width: 90%;
+  }
+}
+
+/* About Us Intro Global css */
+
+/* Mission-Vision Section */
+.mission-vision-section {
+  padding: 40px 4px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.mission-vision-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.mission-vision-text {
+  font-size: 1.2rem;
+  color: #555;
+  text-align: justify;
+}
+
+.mission-vision-icon {
+  color: #e6b633;
+  font-size: 3rem;
+}
+
+/* Align text center on small devices */
+@media (max-width: 768px) {
+  .mission-vision-title {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .mission-vision-text {
+    font-size: 1rem;
+    text-align: center;
+  }
+}
+
+/* Adjust font size for extra small screens */
+@media (max-width: 480px) {
+  .mission-vision-title {
+    font-size: 1.3rem;
+  }
+
+  .mission-vision-text {
+    font-size: 0.9rem;
+  }
+
+  .mission-vision-icon {
+    font-size: 2.5rem;
+  }
+}
+
+/* Mission Vission Global Css  */
+
+/* Privacy Policy */
+.privacy-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.privacy-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.privacy-section {
+  margin-bottom: 30px;
+}
+
+.privacy-section h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.privacy-section p,
+.privacy-section ul {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+}
+
+.privacy-section ul {
+  padding-left: 20px;
+}
+
+.privacy-section ul li {
+  margin-bottom: 10px;
+}
+
+.privacy-hero {
+  background: #FCC737;
+  color: white;
+  text-align: center;
+  padding: 50px 0;
+  margin-top: 80px;
+}
+
+/* Privacy Policy */
+
+/* Terms & Condition */
+.terms-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.terms-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.terms-section {
+  margin-bottom: 30px;
+}
+
+.terms-section p,
+.terms-section ul {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+}
+
+.terms-section ul {
+  padding-left: 20px;
+}
+
+.terms-section ul li {
+  margin-bottom: 10px;
+}
+
+.terms-hero {
+  background: #FCC737;
+  color: white;
+  text-align: center;
+  padding: 50px 0;
+  margin-top: 80px;
+}
+
+/* Terms & Condition */
+
+/* blog css */
+.blog-list-section {
+  padding: 40px;
+}
+
+.blog-card {
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+.blog-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.view-more-button {
+  background-color: #FCC737 !important;
+  border: none !important;
+}
+
+.blog-details {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.blog-image {
+  border-radius: 10px;
+  max-height: 400px;
+  object-fit: cover;
+}
+
+/* Careers */
+/* Careers */
+.careers-list-section {
+  padding: 8rem 0;
+}
+
+.career-card {
+  transition: all 0.3s ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.career-card .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.career-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.view-more-less {
+  border: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  color: #000 !important;
+  box-shadow: none !important;
+  text-align: left !important;
+  font-weight: 500;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.apply-button {
+  background-color: #FCC737 !important;
+  border: none !important;
+  margin-top: 0.5rem !important;
+}
+
+/* Job apply */
+.job-apply-section {
+  padding: 8rem 0;
+}
+
+.job-apply-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.job-apply-form .form-label {
+  font-weight: 500;
+}
+
+.apply-submit-btn {
+  background-color: #fcc737 !important;
+  border: none !important;
+  padding: 10px 30px !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+}
+
+.apply-submit-btn:hover {
+  background-color: #e6b323 !important;
+}
