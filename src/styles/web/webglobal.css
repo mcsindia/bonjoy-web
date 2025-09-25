@@ -1,69 +1,46 @@
 /* Main Wrapper */
 .web-content-wrapper {
   margin: 0 auto;
-  /* Centers the content */
   padding: 0 60px;
-  /* Adds equal padding on both sides */
   max-width: 1200px;
-  /* Ensures the content does not stretch too wide */
   width: 100%;
-  /* Takes full width of the screen */
   box-sizing: border-box;
-  /* Includes padding in the total width */
   text-align: left;
-  /* Ensures text is properly aligned */
 }
 
 /* Responsive Adjustments */
 @media (max-width: 1200px) {
   .web-content-wrapper {
     max-width: 95%;
-    /* Slightly smaller max-width for large screens */
   }
 }
 
 @media (max-width: 992px) {
-
-  /* For tablets & small desktops */
   .web-content-wrapper {
     max-width: 90%;
-    /* Reduce max width */
     padding: 0 15px;
-    /* Adjust padding */
   }
 }
 
 @media (max-width: 768px) {
-
-  /* For tablets & large phones */
   .web-content-wrapper {
     max-width: 95%;
-    /* Almost full width */
     padding: 0 10px;
-    /* Reduce padding */
   }
 }
 
 @media (max-width: 576px) {
-
-  /* For mobile devices */
   .web-content-wrapper {
     max-width: 100%;
-    /* Use full width */
     padding: 0 8px;
-    /* Minimal padding */
   }
 }
 
 @media (max-width: 400px) {
-
-  /* For very small phones */
   .web-content-wrapper {
     padding: 0 5px;
-    /* Minimal padding for compact screens */
   }
 }
-
 /* Main Wrapper */
 
 /* Web Section Title and container */
@@ -77,13 +54,11 @@
 .web-container {
   padding: 2rem;
 }
-
 /* Web Section Title and container */
 
 /* Header Styles */
 .web-navbar {
   background-color: #222;
-  /* dark gradient or solid */
   padding: 0.8rem 1rem;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
 }
@@ -99,7 +74,6 @@
 
 .logo-img {
   height: 60px;
-  /* Increased height */
   width: auto;
   margin-right: 0px;
   padding: 0 !important;
@@ -188,15 +162,12 @@
 /* Footer */
 .web-footer {
   background-color: #222;
-  /* Dark background color */
   color: #f8f9fa;
-  /* Light text color */
   padding-top: 20px;
 }
 
 .footer-logo-img {
   height: 120px;
-  /* Adjust size */
   width: auto;
   margin-right: 0px;
   padding: 0 !important;
@@ -292,8 +263,6 @@
 }
 
 @media (max-width: 768px) {
-
-  /* Smaller Tablets & Large Phones */
   .web-footer {
     padding: 30px 0;
   }
@@ -308,8 +277,6 @@
 }
 
 @media (max-width: 576px) {
-
-  /* Mobile Phones */
   .web-footer h3 {
     font-size: 1.5rem;
   }
@@ -331,7 +298,6 @@
     gap: 10px;
   }
 }
-
 /* Footer */
 
 /* Hero Section for Driver */
@@ -385,16 +351,16 @@
   font-size: 14px;
 }
 
-.signup-form button {
-  width: 100%;
-  padding: 12px;
-  background-color: #45a049;
-  color: white;
-  border: none;
-  font-size: 16px;
-  border-radius: 6px;
-  cursor: pointer;
-  margin-top: 10px;
+.signup-form-button {
+  width: 100% !important;
+  padding: 10px !important;
+  background-color: #45a049 !important;
+  color: white !important;
+  border: none !important;
+  font-size: 16px !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  margin-top: 10px !important;
 }
 
 .signup-form button:hover {
