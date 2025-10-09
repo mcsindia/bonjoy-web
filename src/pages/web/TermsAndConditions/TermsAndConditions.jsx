@@ -84,8 +84,8 @@ export const TermsAndConditions = () => {
         <section className="terms-section">
           <h5>9. Contact Us</h5>
           <p>If you have any questions regarding these terms, please contact us:</p>
-          <p><strong>Email:</strong> support@bonjoyapp.com</p>
-          <p><strong>Phone:</strong> +91 98765 43210</p>
+          <p><strong>Email:</strong> nikhi@maverickconsole.com</p>
+          <p><strong>Phone:</strong> +91 8889785888</p>
           <p><strong>Address:</strong> 123, Main Street, New Delhi, India</p>
         </section>
       </Container>

@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Form, Button, Row, Col, Alert } from "react-bootstrap";
+import { Form, Button, Row, Col,} from "react-bootstrap";
 import { FaStar } from "react-icons/fa";
 
 export const ContactExtras = () => {
@@ -113,11 +113,11 @@ export const ContactExtras = () => {
               <p>If you face any safety-related issues during rides, please contact us immediately.</p>
               <div>
                 <p>
-                  <strong>Helpline Number:</strong> <a href="tel:+18001234567">1800-123-4567</a>
+                  <strong>Helpline Number:</strong> <a href="tel:8889785888">88897 85888</a>
                 </p>
                 <p>
                   <strong>Safety Email:</strong>{" "}
-                  <a href="mailto:safety@ridesharingapp.com">safety@ridesharingapp.com</a>
+                  <a href="mailto:nikhi@maverickconsole.com">nikhi@maverickconsole.com</a>
                 </p>
               </div>
             </Col>

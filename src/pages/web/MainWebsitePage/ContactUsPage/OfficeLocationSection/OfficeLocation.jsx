@@ -15,9 +15,9 @@ export const OfficeLocation = () => {
                             <p>
                                 <strong>Office Address:</strong>
                                 <br />
-                                123 RideShare Avenue,
+                                123, Main Street, 
                                 <br />
-                                Downtown City, 10101
+                                New Delhi, India
                             </p>
                         </div>
                         <p>
